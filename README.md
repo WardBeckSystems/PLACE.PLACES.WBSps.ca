@@ -11,9 +11,6 @@ city's sensors, a harbour's hydrophones).
 | Where a position stands | Panned round the listener, like the [ARENA](https://github.com/WardBeckSystems/PLACE.ARENA.WBSps.ca). Rooms ring by how far out a position stands. On a map, or wherever the mics are wired or radioed in, a position is never heard late. |
 | How tall it stands | How loud: flat = OFF … +10 dB. |
 
-`places.json` holds the data, which `src/modules/venue/pick.ts` in the XTM draws and `tools/check-places.mjs` checks.
-`web/index.ts` is the rack. The Audio Tap mixes it
-([PLACE.STAGE.WBSps.ca](https://github.com/WardBeckSystems/PLACE.STAGE.WBSps.ca) `rust/venues`, `/api/places`) to
-`wbs-places-mix`.
+The data is in [Placements.WBSps.ca](https://github.com/WardBeckSystems/Placements.WBSps.ca): one JSON file per placement, its patch list (channel, name, mic type, pattern, position) first. `src/modules/venue/pick.ts` in the XTM draws them and `tools/check-places.mjs` checks them.
 
 Copyright (c) 2026 Ward-Beck Systems (Ward-Beck.com - Ward-Beck.ca). All rights reserved.

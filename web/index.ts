@@ -4,15 +4,14 @@
  * placements … that is very very fast to choose from"): everywhere else microphones are, one rack, the place picked
  * from the drop-up's columns: phones and cars, studios and stages, stations and airports, cockpits and ship bridges,
  * dispatch and control rooms, hearing aids and clinics, factories, the sea, a rover on Mars, and the maps of
- * microphones (a city's sensors, a harbour's hydrophones). The places are data (../places.json), drawn and mixed by the
+ * microphones (a city's sensors, a harbour's hydrophones). The places are data (Placements.WBSps.ca, a file each), drawn and mixed by the
  * venue kit's picked place (src/modules/venue/pick.ts; the TAP's PLACE.STAGE.WBSps.ca/rust/venues, /api/places →
  * wbs-places-mix). On a map the mics are wired or radioed in: never heard late by how far away.
  */
 
-import { PickView, type Catalogue } from '../../src/modules/venue/pick';
-import data from '../places.json';
+import { PickView, catalogue } from '../../src/modules/venue/pick';
 
-export const PLACES = data as unknown as Catalogue;
+export const PLACES = catalogue('places'); // the placements' own files (Placements.WBSps.ca)
 
 export class PlacesView extends PickView {
   constructor(el: HTMLElement) { super(el, 'places', PLACES); }
