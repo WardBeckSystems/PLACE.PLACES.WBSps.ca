@@ -15,7 +15,7 @@
  * Used by: src/app.ts (PlacesView), src/app/lower-unit-switcher.ts (PLACES).
  */
 
-import { PickView, catalogue } from '../../src/modules/venue/pick';
+import { PickView, catalogue } from '../../../../src/modules/venue/pick';
 
 /** The catalogue of places. Why: the drop-up lists it, and the view draws the picked one. */
 export const PLACES = catalogue('places'); // The files of the placements (Placements.WBSps.ca).
