@@ -1,6 +1,6 @@
 # PLACE.PLACES.WBSps.ca
 
-The **PLACES** rack of the Ward-Beck XTM: everywhere else microphones are, in one rack. Pick the place from the
+The **PLACES** bucket of the Ward-Beck XTM: everywhere else microphones are, in one bucket. Pick the place from the
 footer's PLACEMENT drop-up, which lists the places in columns: DEVICES · BROADCAST · LIVE · PUBLIC · SAFETY · MEDICAL ·
 SCIENCE · MAPS. Phones and cars; studios, stages and control rooms; stations and airports; cockpits, ship bridges and
 911 dispatch; hearing aids and clinics; factories, the sea floor and a rover on Mars; and microphones on a map (a
