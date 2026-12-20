@@ -7,7 +7,7 @@
  *
  * The places are data (Placements.WBSps.ca, one file each). The picked place of the venue kit draws and mixes them
  * (src/modules/venue/pick.ts; PLACE.STAGE.WBSps.ca/rust/venues of the TAP, /api/places → wbs-places-mix). On a map,
- * the mics are wired or come in by radio: they are never heard late because of their distance.
+ * the microphones are wired or come in by radio: they are never heard late because of their distance.
  *
  * Why: the user asked for it (user, 2026-12-09: "I would like other places", "a place and a sports placements … that
  * is very very fast to choose from").
@@ -22,5 +22,5 @@ export const PLACES = catalogue('places'); // The files of the placements (Place
 
 /** The PLACES view: the picked place of the venue kit with this catalogue. */
 export class PlacesView extends PickView {
-  constructor(el: HTMLElement) { super(el, 'places', PLACES); }
+  constructor(element: HTMLElement) { super(element, 'places', PLACES); }
 }
