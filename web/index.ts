@@ -6,7 +6,7 @@
  * Mars, and the maps of microphones (the sensors of a city, the hydrophones of a harbour).
  *
  * The places are data (Placements.WBSps.ca, one file each). The picked place of the venue kit draws and mixes them
- * (src/modules/venue/pick.ts; PLACE.STAGE.WBSps.ca/rust/venues of the TAP, /api/places → wbs-places-mix). On a map,
+ * (src/modules/venue/pick.ts; SUB MODULE - PLACE.STAGE.WBSps.ca/rust/venues of the TAP, /api/places → wbs-places-mix). On a map,
  * the microphones are wired or come in by radio: they are never heard late because of their distance.
  *
  * Why: the user asked for it (user, 2026-12-09: "I would like other places", "a place and a sports placements … that
